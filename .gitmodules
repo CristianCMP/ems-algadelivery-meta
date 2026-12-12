@@ -1,0 +1,15 @@
+[submodule "docs"]
+	path = docs
+	url = https://github.com/CristianCMP/ems-algadelivery-docs.git
+[submodule "microservices/gateway"]
+	path = microservices/gateway
+	url = https://github.com/CristianCMP/ems-algadelivery-gateway.git
+[submodule "microservices/service-registry"]
+	path = microservices/service-registry
+	url = https://github.com/CristianCMP/ems-algadelivery-service-registry.git
+[submodule "microservices/delivery-tracking"]
+	path = microservices/delivery-tracking
+	url = https://github.com/CristianCMP/ems-algadelivery-delivery-tracking.git
+[submodule "microservices/courier-management"]
+	path = microservices/courier-management
+	url = https://github.com/CristianCMP/ems-algadelivery-courier-management.git
